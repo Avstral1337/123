@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d18">
+<title>2026 — Год, который не прошёл впустую</title>
+<style>
+:root{--bg:#090d18;--panel:#111a2b;--panel2:#152238;--text:#f4f6fb;--muted:#a9b5c9;--gold:#e8c477;--blue:#8eb8ff;--line:rgba(255,255,255,.11);--green:#8ed6b0;--red:#e99a9a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#1b2b49 0,transparent 42%),radial-gradient(ellipse at 5% 38%,#18243b 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 28px}.nav{position:sticky;top:0;z-index:5;backdrop-filter:blur(16px);background:rgba(9,13,24,.76);border-bottom:1px solid var(--line)}.navin{height:66px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:12px;letter-spacing:.22em;color:var(--gold);font-weight:800}.links{display:flex;gap:22px;font-size:12px;color:var(--muted)}.links a:hover{color:white}
+.hero{min-height:88vh;display:flex;align-items:center;position:relative;overflow:hidden}.hero:after{content:"2026";position:absolute;right:-3vw;bottom:-.18em;font-size:clamp(170px,33vw,410px);font-weight:900;letter-spacing:-.09em;color:rgba(255,255,255,.025);pointer-events:none}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(48px,8vw,92px);line-height:.98;letter-spacing:-.065em;max-width:850px;margin:22px 0}.hero h1 span{color:var(--gold)}.lead{max-width:610px;color:#c0cada;font-size:clamp(16px,2vw,20px)}.herofoot{margin-top:48px;display:flex;align-items:center;gap:18px;color:var(--muted);font-size:12px}.line{height:1px;width:70px;background:var(--gold)}
+section{padding:105px 0;border-top:1px solid var(--line)}.kicker{color:var(--gold);font-size:11px;letter-spacing:.22em;font-weight:800;text-transform:uppercase}.heading{font-size:clamp(34px,5vw,55px);letter-spacing:-.05em;line-height:1.05;margin:12px 0 18px}.sub{color:var(--muted);max-width:650px;margin:0 0 42px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(23,36,58,.92),rgba(14,22,37,.92));border:1px solid var(--line);border-radius:20px;padding:25px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(transparent,var(--gold),transparent);opacity:.7}.span4{grid-column:span 4}.span5{grid-column:span 5}.span6{grid-column:span 6}.span7{grid-column:span 7}.span8{grid-column:span 8}.span12{grid-column:span 12}.num{font-size:clamp(34px,5vw,54px);font-weight:850;letter-spacing:-.06em;color:var(--gold);line-height:1.05}.label{font-size:12px;color:var(--muted);margin-top:9px}.card h3{margin:0 0 9px;font-size:19px}.card p{margin:0;color:#bdc8d8;font-size:14px}.tag{display:inline-block;margin-top:18px;padding:5px 10px;border-radius:30px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);color:var(--green)}.tag.down{color:var(--red)}
+.quote{font-size:clamp(23px,3vw,34px);line-height:1.25;letter-spacing:-.035em;color:#eef2fa;max-width:900px}.quote em{font-style:normal;color:var(--gold)}.timeline{position:relative;margin-top:38px}.timeline:before{content:"";position:absolute;left:79px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--gold),rgba(255,255,255,.08))}.event{display:grid;grid-template-columns:60px 1fr;gap:40px;padding:0 0 32px}.month{color:var(--gold);font-weight:800;font-size:12px;padding-top:5px}.eventbox{padding:18px 22px;border:1px solid var(--line);background:rgba(17,26,43,.65);border-radius:14px}.eventbox h3{font-size:16px;margin:0 0 5px}.eventbox p{font-size:13px;color:var(--muted);margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}.split .card{min-height:250px}.split h3{font-size:23px}.good:before{background:linear-gradient(transparent,var(--green),transparent)}.hard:before{background:linear-gradient(transparent,var(--red),transparent)}
+.final{background:linear-gradient(135deg,rgba(232,196,119,.12),rgba(142,184,255,.07));border:1px solid rgba(232,196,119,.25);border-radius:26px;padding:clamp(28px,6vw,65px);margin-top:30px}.final h2{font-size:clamp(35px,6vw,62px);letter-spacing:-.055em;line-height:1.02;margin:12px 0 20px}.final p{color:#c6d0df;max-width:730px}.footer{padding:35px 0 55px;color:#77849a;font-size:11px;display:flex;justify-content:space-between;gap:15px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:760px){.links{display:none}.hero{min-height:78vh}.wrap{padding:0 20px}section{padding:75px 0}.span4,.span5,.span6,.span7,.span8{grid-column:span 12}.split{grid-template-columns:1fr}.timeline:before{left:54px}.event{grid-template-columns:40px 1fr;gap:28px}.footer{flex-direction:column}.card{padding:22px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap navin"><div class="brand">ЛИЧНЫЙ АРХИВ / 2026</div><nav class="links"><a href="#numbers">Цифры</a><a href="#story">Хроника</a><a href="#balance">Баланс</a><a href="#verdict">Итог</a></nav></div></header>
+<main>
+<section class="hero" style="border:0;padding:40px 0"><div class="wrap">
+<div class="eyebrow">Итоги года · 28 декабря 2026</div>
+<h1>Год, который<br><span>не прошёл впустую.</span></h1>
+<p class="lead">Не идеальный год. Не год побед без потерь. Скорее год, в котором пришлось пересобирать планы, выдерживать неприятные повороты и всё равно двигаться к следующей версии своей жизни.</p>
+<div class="herofoot"><div class="line"></div><span>ЛИЧНАЯ РЕТРОСПЕКТИВА · 2026</span></div>
+</div></section>
+
+<section id="numbers"><div class="wrap">
+<div class="kicker">01 / Год в цифрах</div><h2 class="heading">Что можно измерить.</h2><p class="sub">Несколько точек, которые лучше длинных речей показывают, каким был этот год.</p>
+<div class="grid">
+<div class="card span4 reveal"><div class="num">3444</div><div class="label">Рейтинг в WoW M+</div><p style="margin-top:15px">Цель в 3400 была не просто достигнута. Планка оказалась выше.</p><span class="tag">Рост</span></div>
+<div class="card span4 reveal"><div class="num">+209</div><div class="label">Пунктов от отметки 3235</div><p style="margin-top:15px">Прогресс не случился сам. За ним стояли ключи, практика и время.</p><span class="tag">Результат</span></div>
+<div class="card span4 reveal"><div class="num">≈340k ₽</div><div class="label">Сбережения к концу года</div><p style="margin-top:15px">От почти 500 тысяч осталось меньше. Но финансовая подушка не исчезла.</p><span class="tag down">Цена паузы</span></div>
+<div class="card span6 reveal"><h3>Краснодар всё ещё в планах</h3><p>Переезд не состоялся в задуманный срок. Но направление не потерялось: желание выбраться из Туапсе и начать следующий этап осталось.</p><span class="tag down">Отложено, не отменено</span></div>
+<div class="card span6 reveal"><h3>Большая стоматологическая перестройка</h3><p>Имплантация и восстановление зубов стали одним из самых масштабных личных проектов года. Это не мелкая бытовая задача, а серьёзное изменение, которое потребовало времени, терпения и сил.</p><span class="tag">Большой личный этап</span></div>
+<div class="card span6 reveal"><h3>Новый рабочий этап</h3><p>Работа на складе Estel закончилась весной. Вместе с ней закончился и период, когда стабильная зарплата покупалась физической нагрузкой.</p><span class="tag">Глава закрыта</span></div>
+</div></div></section>
+
+<section id="story"><div class="wrap">
+<div class="kicker">02 / Хроника</div><h2 class="heading">Год по главам.</h2><p class="sub">Не каждый месяц был громким. Но некоторые повороты заметно изменили траекторию.</p>
+<div class="timeline">
+<div class="event reveal"><div class="month">МАРТ</div><div class="eventbox"><h3>Работа начинает требовать слишком много</h3><p>Физическая нагрузка и напряжение накапливаются. Старый рабочий режим перестаёт выглядеть устойчивым.</p></div></div>
+<div class="event reveal"><div class="month">АПРЕЛЬ</div><div class="eventbox"><h3>Закрытие главы Estel</h3><p>Уход с работы, которая давала понятный доход, но дорого обходилась по силам. Не поражение, а необходимость пересмотреть условия.</p></div></div>
+<div class="event reveal"><div class="month">ЛЕТО</div><div class="eventbox"><h3>Пауза и переоценка</h3><p>Вместо немедленного возвращения в прежний ритм появляется задача найти более спокойную работу и не потерять финансовую опору.</p></div></div>
+<div class="event reveal"><div class="month">ОСЕНЬ</div><div class="eventbox"><h3>План на Краснодар становится конкретнее</h3><p>Переезд перестаёт быть абстрактной мечтой: считаются деньги, аренда и реальные расходы. Выясняется, что одного желания недостаточно, нужен запас.</p></div></div>
+<div class="event reveal"><div class="month">ДЕКАБРЬ</div><div class="eventbox"><h3>Маленькая большая победа в WoW</h3><p>Цель 3400 закрыта, рейтинг вырос до 3444. Плюс помощь Анастасии. Не главный жизненный итог, но вполне настоящий результат.</p></div></div>
+<div class="event reveal"><div class="month">ДЕКАБРЬ</div><div class="eventbox"><h3>Кино, которое задело по-настоящему</h3><p>Фильм «Майкл» стал одним из главных эмоциональных событий года. История и музыка Майкла Джексона оказались не просто развлечением, а чем-то личным.</p></div></div>
+</div></div></section>
+
+<section id="balance"><div class="wrap">
+<div class="kicker">03 / Без лака и фильтров</div><h2 class="heading">Победы и просадки.</h2><p class="sub">Честный итог не обязан делать вид, что всё было прекрасно. И не обязан превращать трудный год в катастрофу.</p>
+<div class="split">
+<div class="card good reveal"><h3>Что получилось</h3><p>• Достигнута цель 3400 в WoW, итоговый рейтинг 3444.<br><br>• Пройден огромный этап восстановления зубов с помощью имплантов.<br><br>• Не исчезла финансовая подушка, несмотря на заметные расходы за год.<br><br>• Появилось более трезвое понимание, какую работу ты готов рассматривать дальше: меньше физической нагрузки, меньше постоянного общения.<br><br>• Сохранилась ясная цель переезда, а не просто желание «когда-нибудь всё поменять».<br><br>• Нашлось сильное эмоциональное впечатление года, которое действительно запомнится.</p></div>
+<div class="card hard reveal"><h3>Что не получилось</h3><p>• Переезд в Краснодар снова отодвинулся.<br><br>• Сбережения сократились примерно с 500 до 340 тысяч рублей.<br><br>• После ухода с работы не появилось новой устойчивой финансовой системы.<br><br>• Поиск подходящей работы осложняется тем, что хочется одновременно нормальную зарплату, спокойные условия и минимум физической нагрузки.<br><br>• Некоторые решения пришлось откладывать не потому, что они не важны, а потому что сейчас не хватает ресурса.</p></div>
+</div>
+<div class="card span12 reveal" style="margin-top:16px"><div class="kicker">Главный конфликт года</div><p class="quote" style="margin-top:16px">Ты хочешь перемен, но для перемен нужны деньги и устойчивость. А чтобы получить устойчивость, приходится сначала пережить период, когда её как раз нет.</p></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="kicker">04 / Что осталось с тобой</div><h2 class="heading">Не только достижения.</h2>
+<div class="grid">
+<div class="card span7 reveal"><h3>Тебе всё ещё есть ради чего двигаться</h3><p>Краснодар, собственный следующий этап, более подходящая работа, близкие люди, игры, музыка и вещи, которые способны по-настоящему цеплять. Год не отнял у тебя интерес к будущему.</p></div>
+<div class="card span5 reveal"><h3>Ты стал точнее в требованиях</h3><p>Уже недостаточно просто получать зарплату. Важны цена этой зарплаты, условия и то, какой жизнью ты расплачиваешься за неё.</p></div>
+<div class="card span12 reveal"><p class="quote">И, пожалуй, самое важное: <em>отложенный план — ещё не проигранный план.</em> Но в следующем году ему понадобится не только желание, а конкретная система действий.</p></div>
+</div></div></section>
+
+<section id="verdict"><div class="wrap">
+<div class="kicker">05 / Вердикт</div>
+<div class="final reveal"><div class="eyebrow">Итог на 28 декабря 2026</div><h2>Не год прорыва.<br><span style="color:var(--gold)">Год перестройки.</span></h2>
+<p>2026-й не дал тебе того главного результата, которого ты ждал: переезда и нового устойчивого старта. Это факт, и украшать его бессмысленно.</p>
+<p>Но год не был пустым. Ты закрыл одну рабочую главу, лучше понял свои ограничения и требования, сохранил часть накоплений, продвинулся в игре к конкретной цели и не отказался от идеи изменить свою жизнь.</p>
+<p>Главная задача на 2027 год — превратить намерение в маршрут: работа, доход, бюджет, переезд. Не пытаться решить всё одним рывком. Сделать так, чтобы следующий шаг не разрушал предыдущий.</p>
+<div style="margin-top:35px;color:var(--gold);font-size:12px;letter-spacing:.16em;font-weight:800">2027 · НЕ ОБЕЩАНИЕ. ПЛАН.</div>
+</div>
+<div class="footer"><span>ЛИЧНЫЙ АРХИВ · 2026</span><span>Составлено по событиям и разговорам за год · срез на 28.12.2026</span></div>
+</div></section>
+</main>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
