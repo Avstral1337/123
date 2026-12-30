@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#21132f">
+<title>Маленькое волшебство</title>
+<style>
+:root{--ink:#f8f0ff;--muted:#d5c5e2;--gold:#ead6a8;--line:rgba(255,244,255,.25);--glass:rgba(35,19,51,.55)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 50% 43%,#654675 0%,#49305f 34%,#30203f 67%,#170f22 100%);background-attachment:fixed;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at center,transparent 35%,rgba(9,5,16,.22) 72%,rgba(5,3,10,.72) 130%)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.19;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='170' viewBox='0 0 190 170'%3E%3Cg fill='none' stroke='%23fff7ff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='.9'%3E%3Cpath d='M18 45c-8-9 5-18 12-10 2-12 19-12 20 1 11-5 18 9 10 16-1 10-17 13-23 5-8 7-21 0-19-9-9 0-13-7-8-13z'/%3E%3Ccircle cx='39' cy='46' r='1.5' fill='%23fff7ff'/%3E%3Cpath d='M31 57q8 6 15-1M38 61l-1 8m-8 0h18M115 27q-8-9 0-17 8 8 0 17zm0 0q9-8 17 0-8 9-17 0zm0 0q-9 8 0 17 8-8 0-17zm0 0q-8-9-17 0 8 9 17 0zM115 27v17m-8-9h16'/%3E%3Cpath d='M150 91c0-12 18-12 18 0 12-5 18 12 7 18 3 12-14 17-21 8-10 7-22-4-15-14-7-8 1-17 11-12z'/%3E%3Cpath d='M17 130q9-10 18 0t18 0m-18 0v15m-7 0h14M96 112q0-12 12-12t12 12m-24 0h24m-12-12v-8m-5 38q5-6 10 0'/%3E%3C/g%3E%3C/svg%3E")}
+main{position:relative;z-index:1;width:min(1040px,calc(100% - 34px));margin:0 auto;padding:54px 0 90px}
+.topline{text-align:center;margin:0 auto 34px;color:#eadcf2;font-size:12px;letter-spacing:.28em;text-transform:uppercase;opacity:.85}
+h1{text-align:center;font-weight:400;font-size:clamp(34px,6vw,58px);letter-spacing:.025em;margin:0 0 12px;text-shadow:0 4px 28px #1a0e25}
+.intro{text-align:center;color:#e3d4eb;font-size:16px;margin:0 auto 42px;max-width:560px;line-height:1.7}
+details{margin:18px 0;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,rgba(65,39,82,.62),rgba(27,16,40,.62));box-shadow:0 18px 45px rgba(8,3,15,.2);backdrop-filter:blur(8px);overflow:hidden}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:21px 25px;user-select:none}
+summary::-webkit-details-marker{display:none}
+.number{color:var(--gold);font-size:13px;letter-spacing:.16em}
+.heading{font-size:clamp(18px,3vw,23px);font-weight:400;flex:1}
+.chevron{width:28px;height:28px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:grid;place-items:center;color:#f1dfbd;transition:transform .25s}
+details[open] .chevron{transform:rotate(180deg)}
+.panel{padding:0 25px 28px;border-top:1px solid rgba(255,255,255,.1)}
+.postcard{min-height:330px;margin:25px auto 0;max-width:760px;border:1px solid rgba(245,224,190,.65);border-radius:8px;padding:12px;background:linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,.015));box-shadow:0 14px 40px rgba(8,3,15,.24)}
+.postcard-inner{min-height:304px;border:1px solid rgba(245,224,190,.35);display:grid;place-items:center;text-align:center;padding:25px;background:radial-gradient(ellipse at center,rgba(255,255,255,.055),transparent 72%)}
+.placeholder{color:#e6d9e9;font-size:14px;letter-spacing:.08em;line-height:1.8}
+.small-star{display:block;color:var(--gold);font-size:25px;margin-bottom:12px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:25px}
+.memory{border:1px solid rgba(245,224,190,.55);border-radius:13px;padding:9px;background:rgba(255,255,255,.055);box-shadow:0 12px 30px rgba(8,3,15,.18)}
+.shot{aspect-ratio:16/10;border:1px dashed rgba(255,245,255,.38);border-radius:7px;display:grid;place-items:center;text-align:center;padding:15px;background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(15,8,24,.18));color:#dfd0e7;font-size:13px;line-height:1.6}
+.memory-caption{text-align:center;color:#d9c9e2;font-size:13px;padding:11px 4px 3px}
+.empty-section{min-height:180px;display:grid;place-items:center;text-align:center;color:#dfd0e7;line-height:1.8;padding:22px}
+footer{text-align:center;color:#cbb9d6;font-size:12px;letter-spacing:.12em;margin-top:42px;opacity:.75}
+@media(max-width:600px){main{width:calc(100% - 22px);padding-top:38px}.gallery{gap:12px}.panel{padding:0 13px 20px}summary{padding:18px 15px;gap:11px}.postcard{min-height:260px}.postcard-inner{min-height:234px}.memory{padding:6px}.memory-caption{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="topline">маленькая страница, сделанная с теплом</div>
+  <h1>Для тебя ✧</h1>
+  <p class="intro">Здесь будут собраны наши моменты, тёплые слова и маленькие сюрпризы.</p>
+
+  <details open>
+    <summary><span class="number">01</span><span class="heading">Новогодняя открытка</span><span class="chevron">⌄</span></summary>
+    <div class="panel">
+      <div class="postcard"><div class="postcard-inner"><div class="placeholder"><span class="small-star">✧</span>Здесь появится наша новогодняя открытка</div></div></div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="number">02</span><span class="heading">Наши маленькие воспоминания</span><span class="chevron">⌄</span></summary>
+    <div class="panel">
+      <div class="gallery">
+        <div class="memory"><div class="shot">Место для скриншота № 1</div><div class="memory-caption">Наш момент</div></div>
+        <div class="memory"><div class="shot">Место для скриншота № 2</div><div class="memory-caption">Наш момент</div></div>
+        <div class="memory"><div class="shot">Место для скриншота № 3</div><div class="memory-caption">Наш момент</div></div>
+        <div class="memory"><div class="shot">Место для скриншота № 4</div><div class="memory-caption">Наш момент</div></div>
+      </div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="number">03</span><span class="heading">То, что я хочу тебе сказать</span><span class="chevron">⌄</span></summary>
+    <div class="panel"><div class="empty-section">Здесь будут твои личные слова о ней.<br>Без шаблонных фраз. Только то, что действительно хочется сказать.</div></div>
+  </details>
+
+  <details>
+    <summary><span class="number">04</span><span class="heading">Ещё кое-что для тебя</span><span class="chevron">⌄</span></summary>
+    <div class="panel"><div class="empty-section">Здесь спрячем небольшой сюрприз.<br>Пусть она найдёт его сама.</div></div>
+  </details>
+  <footer>сделано с теплом · ✧</footer>
+</main>
+</body>
+</html>
